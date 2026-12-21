@@ -1,6 +1,6 @@
 # Suricata Honeypot Report — 24h Snapshot
 
-**Time window:** Aug 29, 2025 00:00 CT → Aug 30, 2025 00:00 CT  
+**Time window:** Aug 29, 2025 14:20 CDT to Aug 30, 2025 14:20 CDT  
 **Total events:** 165,197  
 **Unique source IPs:** 200  
 **Peak activity:** Aug 29, 20:00 CT with ~14,636 events  
